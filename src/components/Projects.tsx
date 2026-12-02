@@ -432,7 +432,7 @@ export default function Projects() {
               className="w-16 h-16 rounded-xl overflow-hidden relative group transition-transform hover:-translate-y-2 hover:scale-110 active:scale-95 shadow-lg border border-white/10 bg-[#0A070E]"
             >
               <div className="absolute inset-0 bg-[#C084FC]/20 group-hover:bg-[#C084FC]/40 transition-colors z-10" />
-              <img src={`/projects/${activeProject.title}/cover.webp`} alt="App Icon" className="w-full h-full object-cover" onError={(e) => (e.currentTarget.style.display = 'none')} />
+              <img src={activeProject.imageUrl} alt="App Icon" className="w-full h-full object-cover" onError={(e) => (e.currentTarget.style.display = 'none')} />
               <div className="absolute inset-x-0 bottom-1 flex justify-center z-20">
                 <div className="w-1 h-1 bg-white/80 rounded-full shadow-[0_0_4px_white]" />
               </div>

@@ -4,7 +4,7 @@
 
 ### AI & Machine Learning Student | Frontend Developer | Building Modern Web Experiences
 
-[![Portfolio](https://img.shields.io/badge/Live-Portfolio-blue?style=for-the-badge&logo=google-chrome)](https://kskreddy2k7.github.io/kskreddy/)
+[![Portfolio](https://img.shields.io/badge/Live-Portfolio-blue?style=for-the-badge&logo=google-chrome)](https://kskreddy2k7.github.io/kskrportfolio/)
 [![GitHub](https://img.shields.io/badge/GitHub-kskreddy2k7-181717?style=for-the-badge&logo=github)](https://github.com/kskreddy2k7)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Kata%20Sai%20Kranthu%20Reddy-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/kata-sai-kranthu-reddy-b02848377)
 
@@ -16,7 +16,7 @@
 
 ### 🚀 Portfolio Website
 
-**🔗 https://kskreddy2k7.github.io/kskreddy/**
+**🔗 https://kskreddy2k7.github.io/kskrportfolio/**
 
 ---
 
@@ -103,7 +103,7 @@ src/
 ## Clone Repository
 
 ```bash
-git clone https://github.com/kskreddy2k7/kskreddy.git
+git clone https://github.com/kskreddy2k7/kskrportfolio.git
 ```
 
 ---
@@ -215,7 +215,7 @@ https://www.linkedin.com/in/kata-sai-kranthu-reddy-b02848377
 
 ## Portfolio
 
-https://kskreddy2k7.github.io/kskreddy/
+https://kskreddy2k7.github.io/kskrportfolio/
 
 ---
 
